@@ -1,0 +1,341 @@
+$theme-colors: (
+  "primary":   #ff9500,
+  "secondary": #6c757d,
+  "info":      #6f42c1,
+  "success":   #198754,
+  "warning":   #ffc107,
+  "danger":    #dc3545,
+  "light":     #f8f9fa,
+  "dark":      #212529,
+  "roxo":      #9b59b6,
+
+)!default;
+
+@import "bootstrap/scss/bootstrap";
+@import "@ng-select/ng-select/themes/default.theme.css";
+//@import "ngx-toastr/toastr.css";
+
+
+.btn-primary{
+    color: white
+}
+
+fa-icon{
+    color: white;
+}
+
+// @import "bootstrap/scss/bootstrap";
+
+
+
+// body,
+// html {
+//     height: 100%;
+// }
+// body {
+//     background: #d9e0e7;
+//     font-size: 12px;
+//     color: #707478;
+// }
+
+// .page-container{
+//     width: 1080px;
+//     margin: 0 auto;
+//     -webkit-box-shadow: 0 0px 30px rgba(0,0,0,0.5);
+//     box-shadow: 0 0px 30px rgba(0,0,0,0.5);
+//     min-height: 100%;
+//     background: #d9e0e7;
+//     overflow: hidden;
+//     position: relative;
+// }
+
+
+.ng-select .ng-select-container{
+   border: 1px solid #ced4da;
+   border-radius: 6px;
+   min-height: 39px;
+}
+
+.ng-select .ng-select-container .ng-value-container{
+   border-top: 0px;
+}
+
+
+.ng-value .ng-star-inserted{
+   padding: .375rem .75rem;
+}
+
+.ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked{
+   background-color:  #ff950080;
+   color: black;
+}
+
+.ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-selected{
+    background-color: #ff9500;
+    color: white;
+}
+
+.ng-select.ng-select-focused .ng-select-container:after{
+   border-color: transparent;
+}
+
+.ng-select.ng-select-focused .ng-select-container .ng-arrow-wrapper .ng-arrow{
+   color: #ff9500;
+}
+
+.ng-select.ng-select-focused .ng-select-container .ng-arrow-wrapper .ng-arrow:focus{
+    color: #ff9500;
+ }
+ 
+.ng-option .ng-option-selected .ng-option-marked{
+    background-color:#ffc97e;
+}
+
+.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value{
+    background-color:#ffc97e;
+}
+
+.ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-selected, .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-selected.ng-option-marked{
+
+    background-color:#ffc97e;
+}
+
+.form-control:focus{
+   border-color: #ffc97e;
+   box-shadow: 0 1px 1px #ffc97e inset, 0 0 8px #ffc97e;
+   outline: 0 none;
+}
+
+.form-control::selection{
+    background-color: #ffc97e;
+ }
+
+.btn-amazongas{
+    background-color: #FF9500;
+    color: white;
+}
+
+.btn-amazongas:hover{
+    background-color: #d35400;
+    color: white;
+}
+.btn-circle {
+    width: 18px;
+    height: 18px;
+    padding: 0px 3px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 0;
+    background-color: orange;
+    color: honeydew;
+}
+
+.btn-circle-refresh {
+    width: 18px;
+    height: 18px;
+    padding: 0px 3px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 0;
+    background-color: mediumseagreen;
+    color: white;
+    margin-right: 5px;
+}
+
+.btn-circle-close {
+    width: 18px;
+    height: 18px;
+    padding: 0px 3px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 0;
+    background-color: red;
+    color: honeydew;
+    margin-right: 5px;
+}
+
+/* Sobrescreve a cor de fundo para o item ativo e selecionado */
+.dropdown-item:active, .dropdown-item:focus {
+    background-color: orange;
+    color: white; /* Também pode alterar a cor do texto se quiser */
+  }
+// fa-icon{
+//     padding-right: 5px;
+// }
+
+.modal-header{
+    background-color: black;
+     color: white;
+     padding-left: 12px;
+     padding-top: 8px;
+     padding-bottom: 8px;
+}
+
+.modal-title{
+    font-size: 18px;
+    letter-spacing: 0.5;
+    font-weight: 300;
+    color: white;
+}
+
+.swal2-styled.swal2-confirm {
+    background-color: #ff8500 !important; 
+}
+
+
+/* Absolute Center Spinner */
+.loading {
+    position: fixed;
+    z-index: 999;
+    height: 2em;
+    width: 2em;
+    overflow: show;
+    margin: auto;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+/* Transparent Overlay */
+.loading:before {
+    content: '';
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.3);
+}
+
+/* :not(:required) hides these rules from IE9 and below */
+.loading:not(:required) {
+    /* hide "loading..." text */
+    font: 0/0 a;
+    color: transparent;
+    text-shadow: none;
+    background-color: transparent;
+    border: 0;
+}
+
+.loading:not(:required):after {
+    content: '';
+    display: block;
+    font-size: 10px;
+    width: 1em;
+    height: 1em;
+    margin-top: -0.5em;
+    -webkit-animation: spinner 1500ms infinite linear;
+    -moz-animation: spinner 1500ms infinite linear;
+    -ms-animation: spinner 1500ms infinite linear;
+    -o-animation: spinner 1500ms infinite linear;
+    animation: spinner 1500ms infinite linear;
+    border-radius: 0.5em;
+    -webkit-box-shadow: rgba(0, 0, 0, 0.75) 1.5em 0 0 0, rgba(0, 0, 0, 0.75) 1.1em 1.1em 0 0, rgba(0, 0, 0, 0.75) 0 1.5em 0 0, rgba(0, 0, 0, 0.75) -1.1em 1.1em 0 0, rgba(0, 0, 0, 0.5) -1.5em 0 0 0, rgba(0, 0, 0, 0.5) -1.1em -1.1em 0 0, rgba(0, 0, 0, 0.75) 0 -1.5em 0 0, rgba(0, 0, 0, 0.75) 1.1em -1.1em 0 0;
+    box-shadow: rgb(204,102,0) 1.5em 0 0 0, rgb(204,102,0) 1.1em 1.1em 0 0, rgb(204,102,0) 0 1.5em 0 0, rgb(204,102,0) -1.1em 1.1em 0 0, rgb(204,102,0) -1.5em 0 0 0, rgb(204,102,0) -1.1em -1.1em 0 0, rgb(204,102,0) 0 -1.5em 0 0, rgb(204,102,0) 1.1em -1.1em 0 0;
+}
+
+.form-check-input {
+    width: 1em; /* Largura padrão */
+    height: 1em; /* Altura padrão */
+    margin-top: 0.25em; /* Margem superior */
+    vertical-align: top; /* Alinhamento vertical */
+    background-color: #fff; /* Fundo branco */
+    background-repeat: no-repeat; /* Sem repetição de fundo */
+    background-position: center; /* Posição do fundo centralizada */
+    background-size: contain; /* Tamanho ajustado para caber no elemento */
+    border: 1px solid #b3b3b3; /* Cor da borda */
+    border-radius: 0.25em; /* Borda levemente arredondada */
+    appearance: none; /* Remove estilos padrões dos navegadores */
+    -webkit-print-color-adjust: exact; /* Ajusta impressão para cores exatas */
+    color-adjust: exact; /* Ajusta para renderização precisa */
+  
+    &:checked {
+      background-color: #ff9500; /* Fundo azul para checkbox marcado */
+      border-color: #ff9500; /* Borda azul para checkbox marcado */
+    }
+  
+    &:focus {
+      border-color: #ff9500; /* Borda azul-claro no foco */
+      outline: 0; /* Remove outline */
+      box-shadow: 0 0 0 0.25rem rgba(245, 170, 84, 0.25); /* Sombra azul-claro */
+    }
+  
+    &:disabled {
+      pointer-events: none; /* Desabilita interação */
+      background-color: #e9ecef; /* Fundo cinza */
+      border-color: #ced4da; /* Borda cinza */
+    }
+  }
+  
+/* Animation */
+
+@-webkit-keyframes spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+@-moz-keyframes spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+@-o-keyframes spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+@keyframes spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+/* FINAL Absolute Center Spinner */

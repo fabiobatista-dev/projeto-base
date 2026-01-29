@@ -1,0 +1,10 @@
+{
+    "/api": {
+      "target": "https://websigas.amazongas.com.br/intranet/API-GATEWAY/",
+      "secure": true,
+      "pathRewrite": {
+      "^/api": ""
+    },
+      "changeOrigin": true
+    }
+  }

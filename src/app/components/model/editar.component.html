@@ -1,0 +1,124 @@
+<div class="card" style="margin: 10px">
+        <div class="card-header" style="background-color: black; color: white">
+        <div class="d-flex justify-content-between">
+            <span style="font-size: 16px">Editar Avaliação</span>
+            <div class="h-25">
+                <button type="button" class="btn btn-default btn-circle-refresh">
+                    <fa-icon [icon]="faRedo" size="sm"></fa-icon>
+                </button>
+                <button type="button" class="btn btn-default btn-circle" (click)="isCollapsed = !isCollapsed"
+                    [attr.aria-expanded]="!isCollapsed" aria-controls="collapsePedidoSearch">
+                    <fa-icon [icon]="faMinus" size="sm"></fa-icon>
+                </button>
+                <button
+                    (click)="closeModal()"
+                    type="button"
+                    class="btn btn-default btn-circle-close mx-1">
+                    <fa-icon [icon]="faTimes" size="sm"></fa-icon>
+                </button>
+            </div>
+        </div>
+    </div>  
+    <div id="collapsePedidoSearch" [collapse]="isCollapsed" [isAnimated]="true">
+        <div class="card-body" style="padding-top: 12px;">
+            <div class="container-fluid">
+                <div class="row mt-3 d-flex">
+                    <div class="d-flex">
+                        <p class="me-2">Id Movimento: <span class="ms-1 fw-bold text-roxo">{{ IDMOV }}</span></p>|
+                        <p class="me-2 mx-2">Data da Emissão: <span class="ms-1 fw-bold text-roxo">{{ DATA_EMISSAO }}</span></p>
+                    </div>    
+
+                    <div class="d-flex">
+                        <p class="me-2">Movimento: <span class="ms-1 fw-bold text-roxo">{{ MOVIMENTO }}</span></p>|
+                        <p class="me-2 mx-2">Nota Fiscal: <span class="ms-1 fw-bold text-roxo">{{ NOTA_FISCAL }}</span></p>|
+                        <p class="me-2 mx-2">Razão Social: <span class="ms-1 fw-bold text-roxo">{{ RAZAO_SOCIAL }}</span></p>
+                    </div>
+                </div>   
+            </div> 
+             <hr>
+            <div class="container-fluid">
+                <form [formGroup]="formupdateAvaliacao" name="searchForm">
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-6 d-flex align-items-center">
+                            <label for="dataAvaliacao" class="me-2 mb-0 text-nowrap">Data Avaliação Indice Atendimento</label>
+                            <input class="form-control" type="date" id="dataAvaliacao" formControlName="dataAvaliacao" >
+                        </div>
+                    
+                        <div class="form-group col-lg-6 d-flex align-items-center">
+                            <label for="nomeAvaliador" class="me-2 mb-0 text-nowrap">Nome do Avaliador</label>
+                            <input class="form-control" type="text" id="nomeAvaliador" formControlName="nomeAvaliador">
+                        </div>
+                    </div>  
+
+                     <div class="row mt-5">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="qualificacao" class="me-2 mb-0 text-nowrap w-50">Qualificação Fornec/Serv. Prest. Dentro Esp:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="qualificacao" ></ng-select>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="prazo" class="me-2 mb-0 text-nowrap w-50 w-50">Prazo Combinado Atendido (Entrega):</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="prazo" ></ng-select>
+                        </div>
+                    </div>
+
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="informacoes" class="me-2 mb-0 text-nowrap w-50">Informações Espec. N.F Conf. Ord. Compra:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="informacoes" ></ng-select>
+                        </div>
+                    </div>
+
+                     <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="atendimento" class="me-2 mb-0 text-nowrap w-50">Atendimento Satisfatório:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="atendimento" ></ng-select>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="aspecto" class="me-2 mb-0 text-nowrap w-50">Aspecto Físico Merc./Embal. Após Entrega:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="aspecto" ></ng-select>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="contrato" class="me-2 mb-0 text-nowrap w-50">Contato Pessoal / Pessoal / Site:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="contrato" ></ng-select>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="existencia" class="me-2 mb-0 text-nowrap w-50">Existência Assistência Técnica / Treinam:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="existencia" ></ng-select>
+                        </div>
+                    </div>
+                
+                    <div class="row mt-3">
+                        <div class="form-group col-lg-12 d-flex align-items-center">
+                            <label for="requisitos" class="me-2 mb-0 text-nowrap w-50">Requisitos Legais:</label>
+                            <ng-select placeholder="Selecione uma opção" class="w-100" [tabIndex]="0" [items]="opcoesAvaliacao" bindLabel="descricao" bindValue="codigo" formControlName="requisitos" ></ng-select>
+                        </div>
+                    </div>
+
+                     <div class="row mt-3">
+                        <div class="d-flex justify-content-end mt-4">
+                            <button class="btn btn-primary me-2" type="button" title="Salvar" (click)="salvar()">Salvar</button>
+                            <button class="btn btn-danger me-2" type="button" title="Cancelar" (click)="closeModal()">
+                                Cancelar
+                            </button>
+                        </div>
+                    </div>
+                
+                </form>    
+            </div>
+        </div>    
+    </div>
+</div>
+
+
+

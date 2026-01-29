@@ -1,0 +1,15 @@
+:host ::ng-deep .tooltip-inline .tooltip-inner {
+  background-color: #1f1f1f;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  width: 450px;
+  max-width: 700px;
+
+  white-space: normal;
+  padding: 12px 16px;
+  text-align: left;
+  
+}

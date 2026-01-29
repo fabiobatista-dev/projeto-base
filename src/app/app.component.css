@@ -1,0 +1,15 @@
+.tooltip-custom .tooltip-inner {
+  background-color: #1f1f1f;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  max-width: 1200px !important; /* aumenta a largura máxima */
+  width: max-content;           /* ocupa o conteúdo */
+  white-space: normal;          /* permite quebra de linha */
+  padding: 12px 16px;
+
+  text-align: left;
+  border-radius: 6px;
+}

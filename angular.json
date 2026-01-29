@@ -51,15 +51,27 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
+            "styles": [              
+              "src/styles.css",
+              "src/amazongas-theme.scss",
+              "node_modules/datatables.net-buttons-dt/css/buttons.dataTables.css"
+              
+              
             ],
-            "scripts": [],
-            "server": "src/main.server.ts",
-            "prerender": true,
-            "ssr": {
-              "entry": "server.ts"
-            }
+            "scripts": [
+              "node_modules/jquery/dist/jquery.js",
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
+              "node_modules/datatables.net/js/jquery.dataTables.js",
+              "node_modules/jszip/dist/jszip.js",          
+
+              "node_modules/datatables.net-buttons/js/dataTables.buttons.js",
+              "node_modules/datatables.net-buttons/js/buttons.colVis.js",
+              "node_modules/datatables.net-buttons/js/buttons.flash.js",
+              "node_modules/datatables.net-buttons/js/buttons.html5.js",
+              "node_modules/datatables.net-buttons/js/buttons.print.js"
+                
+            ]
+            
           },
           "configurations": {
             "production": {
@@ -122,5 +134,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "8942a182-8edd-4d21-be44-2cfeb2bc0411"
   }
 }

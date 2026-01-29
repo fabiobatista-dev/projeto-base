@@ -1,0 +1,93 @@
+<!-- ADICIONAR OS TRECHO -->
+<div *ngIf="!blokTelaVersion" class="container mt-5">
+  <div class="row mt-5">
+      <div class="col text-center mt-5">
+          <label class="h1 text-danger mt-5">Está tela precisa ser atualizada...</label>
+          <p class="h3 text-muted mt-4">Clique no link abaixo, para ver um tutorial de como atualizar a tela.</p>
+          <p><a class="h4 text-primary
+" target="_blank" href="https://docs.google.com/document/d/1ucv4S5_lEwlgmRC17Pk8026bOMBXBewzVS7fs5cLcHA/edit?usp=sharing">Utilizo Chrome  - Clique aqui.</a></p>
+          <p><a class="h4 text-primary
+" target="_blank" href="https://docs.google.com/document/d/1d0CQQd6966RErVmGU9bzhBAhfqRw8nVPKlQ_CNC1IDc/edit?usp=sharing">Utilizo FireFox - Clique aqui.</a></p>
+      </div>
+  </div>
+</div>
+
+<div *ngIf="blokTelaVersion" >
+    <div class="card">
+        <div class="card-header" style="background-color: black;color: white">
+            <div class="d-flex justify-content-between">
+            <span style="font-size:16px">Planilha Web</span>
+            
+            <div class="h-25">
+                <button type="button" class="btn btn-default btn-circle-refresh">
+                <fa-icon [icon]="faRedo" size="sm"></fa-icon>
+                </button>
+                <button type="button" class="btn btn-default btn-circle" (click)="isCollapsed = !isCollapsed"
+                [attr.aria-expanded]="!isCollapsed" aria-controls="collapsePedidoSearch">
+                <fa-icon [icon]="faMinus" size="sm"></fa-icon>
+                </button>
+            </div>
+            
+            </div>
+        </div>    
+            <div class="card-body mb-5" style="padding-top: 24px;">
+                <form [formGroup]="formAvaliacao">
+                    <div class="container-fluid p-0">
+                        <div class="row">    
+                            
+                             <div class="form-group col-lg-3">
+                                <label for="filial">Filial</label>
+                                <ng-select [tabIndex]="0" [items]="FILIALLIST" bindLabel="DescricaoComposto" bindValue="filial" formControlName='filial' style="width: 350px;">
+                                </ng-select>
+                            </div> 
+                            
+                            <div class="form-group col-md-1">
+                                <label for="CodNotaFiscal" style="float: right;margin-right: 90px;width: 150px;">Nota Fiscal</label>
+                                <input
+                                class="form-control"
+                                type="text"                                  
+                                id="CodNotaFiscal"
+                                formControlName="CodNotaFiscal"
+                                maxlength="6"
+                                inputmode="numeric"                               
+                                pattern="[0-9]*"
+                                (input)="somenteNumeros($event)"
+                                placeholder="000000"                                
+                                style="float: right;margin-right: 90px;width: 150px;"
+                                />
+                            </div> 
+
+                             <div class="form-group col-lg-1">
+                                <label for="movimento" style="float: right;margin-right: 10px;width: 230px;">Série</label>
+                                <ng-select title="Campo nulo, exibe todos os registros." [tabIndex]="0" [items]="SERIEList" bindLabel="NomeSerie"
+                                bindValue="CodSerie" formControlName='CodSerie' style="float: right;margin-right: 10px;width: 230px;">
+                                </ng-select>
+                            </div>
+
+                             <div class="form-group col-lg-2">
+                                <label for="Codigo" style="float: right;margin-right: 60px;width: 250px;">Código</label>
+                                <input class="form-control" type="text" name="" id="CodVGPlanilha" formControlName="CodVGPlanilha" style="float: right;margin-right: 60px;width: 250px;">
+                            </div>
+                            
+                            <div class="form-group col-lg-2">
+                                <label for="dataInicial" style="float: right;margin-right: 110px;width: 250px;">Data Inicial</label>
+                                <input class="form-control" type="date" name="" id="dataInicial" formControlName="dataInicial" style="float: right;margin-right: 110px;width: 250px;">
+                            </div>   
+                            
+                            <div class="form-group col-lg-2">
+                                <label for="dataInicial" style="float: right;margin-right: 160px;width: 250px;">Data Final</label>
+                                <input class="form-control" type="date" name="" id="dataFinal" formControlName="dataFinal" style="float: right;margin-right: 160px;width: 250px;">
+                            </div>  
+                                                                                                                                            
+                              <div class="form-group col-md-1">
+                                <button class="btn btn-primary me-1" style="margin-top: 25px; width: 120px;position: absolute; right: 190px; top: 65px;" (click)="pesquisar()" id="btnSearch" type="submit" title="Buscar registros">
+                                <fa-icon [icon]="faSearch"></fa-icon> Pesquisar 
+                                </button> 
+                            </div>                                                                                                             
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <app-read></app-read>
+    </div>
+</div>    
